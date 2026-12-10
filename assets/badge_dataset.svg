@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="28" role="img" aria-label="DATASET: SRDF">
+  <title>DATASET: SRDF</title>
+  <clipPath id="badge"><rect width="130" height="28" rx="3"/></clipPath>
+  <g clip-path="url(#badge)">
+    <rect width="74" height="28" fill="#334155"/>
+    <rect x="74" width="56" height="28" fill="#f3c86a"/>
+  </g>
+  <g font-family="Verdana,DejaVu Sans,sans-serif" font-size="10" font-weight="600" letter-spacing="0.5" text-anchor="middle">
+    <text x="37" y="18.5" fill="white">DATASET</text>
+    <text x="102" y="18.5" fill="#253344">SRDF</text>
+  </g>
+</svg>

@@ -1,0 +1,160 @@
+{
+  "filename": "tcse_aasist.pt",
+  "sha256": "405ce4138260fe749a6b6e3792d7d22ed89a458c79a42eb7f84cb140947ccd2a",
+  "bytes": 2144028,
+  "n_parameters": 513162,
+  "config": {
+    "feature_mode": "spatial",
+    "n_fft": 1024,
+    "hop_length": 512,
+    "win_length": 1024,
+    "n_mels": 128,
+    "sample_rate": 16000,
+    "hidden_dim": 128,
+    "dropout": 0.5,
+    "no_mel": true,
+    "no_ild": false,
+    "no_ipd": false,
+    "no_ipd_stats": true,
+    "classifier": "aasist",
+    "enable_fbsa": false,
+    "ipd_cos_sin": true,
+    "target_seconds": 4.0
+  },
+  "source_sha256": "f4ac94bc3488795d92ca7f9e5cc25badcbc6a46bc7056beca74f3bae61ac5cd4",
+  "source_run": "cossin_aasist_ild_ipd_ce_20260624_133031",
+  "source_bytes": 6403898,
+  "epoch": 12,
+  "seed": 42,
+  "training_config": {
+    "target_seconds": 4.0,
+    "batch_size": 256,
+    "num_workers": 16,
+    "prefetch_factor": 4,
+    "epochs": 30,
+    "lr": 0.0001,
+    "lr_decay": 0.5,
+    "lr_decay_interval": 10,
+    "weight_decay": 1e-05,
+    "patience": 5,
+    "seed": 42,
+    "device": "cuda",
+    "samples_per_epoch": null,
+    "log_step_interval": 20,
+    "feature_mode": "spatial",
+    "n_fft": 1024,
+    "hop_length": 512,
+    "win_length": 1024,
+    "n_mels": 128,
+    "hidden_dim": 128,
+    "dropout": 0.5,
+    "no_mel": true,
+    "no_ild": false,
+    "no_ipd": false,
+    "no_ipd_stats": true,
+    "enable_fbsa": false,
+    "ipd_cos_sin": true,
+    "classifier": "aasist",
+    "resume": null,
+    "max_train_items": null,
+    "max_dev_items": null
+  },
+  "validation": {
+    "strict_state_dict_load": true,
+    "state_dict_tensors_identical": 246,
+    "random_waveform_outputs_identical": true,
+    "real_audio_outputs_identical": true,
+    "real_audio_smoke_samples": 20,
+    "real_audio_strict_subset_samples": 16,
+    "direct_and_sliced_strict_agree": true,
+    "full_benchmark_eer_recomputed": true,
+    "torch": "2.1.2+cpu",
+    "device": "cpu",
+    "full_benchmark": {
+      "completed_at_utc": "2026-12-05T15:49:20Z",
+      "snapshot": "SRDF_fixed_20261027",
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "torch": "2.1.2",
+      "evaluation_batch_size": 64,
+      "summary_percent": {
+        "n_scores": 391724,
+        "eer_unit": "percent",
+        "partial_evaluation": false,
+        "align": {
+          "mode": "validated-row-order",
+          "match_rate": 1.0
+        },
+        "Full": {
+          "n_bona": 8938,
+          "n_spoof": 382786,
+          "overall": 3.178277157470636,
+          "seen": 0.011188185276350808,
+          "unseen": 3.309529963016659,
+          "S0": 5.041540102057596e-15,
+          "S1": 0.011188185276377417,
+          "S2": 5.947526542440795e-15,
+          "S3": 1.9406020698245179,
+          "S4": 6.366077422242789,
+          "S5": 0.2685164466323576,
+          "S6": 0.23934466755739686
+        },
+        "Strict": {
+          "n_bona": 8938,
+          "n_spoof": 62566,
+          "overall": 2.3335357862003825,
+          "seen": 0.011188185276350808,
+          "unseen": 3.3228910270764356,
+          "S0": 5.041540102057596e-15,
+          "S1": 0.011188185276377417,
+          "S2": 5.947526542440795e-15,
+          "S3": 1.9243678675304778,
+          "S4": 6.3660774222480985,
+          "S5": 0.2685164466324879,
+          "S6": 0.25732826135588777
+        }
+      },
+      "all_published_cells_match": false,
+      "score_sha256": "1e4c2c3265d9a76a44a0b664363ab3ac712738b9d0abaffc545d30bcc8a17ff5",
+      "strict_score_routes": {
+        "exactly_equal_scores": 71488,
+        "different_scores": 16,
+        "max_abs_score_difference": 0.11679840087890625,
+        "differences_confined_to_direct_final_partial_batch": true,
+        "direct_final_batch_size": 16
+      },
+      "evaluation_memory_fix": {
+        "full_scores_byte_identical": true,
+        "all_full_and_strict_metrics_exactly_equal": true,
+        "score_sha256_after_fix": "1e4c2c3265d9a76a44a0b664363ab3ac712738b9d0abaffc545d30bcc8a17ff5",
+        "peak_account_shmem_bytes_during_fixed_evaluation": 388804608
+      },
+      "documentation": "REPRODUCTION.md"
+    },
+    "code_cleanup_20261207": {
+      "baseline_model_sha256": "5df33a40d7ff99f2115c2651c04369376c18b8c7272a3d3a2ad017774394102a",
+      "release_model_sha256": "f57970c46908912a90819231e7c38503ec23477e40a8ceaf3c96aa490386033f",
+      "state_tensors": 246,
+      "seed42_initial_state_bit_identical": true,
+      "initialization_rng_state_identical": true,
+      "training_logits_gradients_adam_update_bit_identical": true,
+      "paper_features_bit_identical": true,
+      "paper_inference": [
+        {
+          "batch_size": 1,
+          "logits_bit_identical": true
+        },
+        {
+          "batch_size": 2,
+          "logits_bit_identical": true
+        }
+      ],
+      "feature_recipe_dimensions": {
+        "tcse_aasist": 1539,
+        "stereo_mel": 256,
+        "ild": 513,
+        "ild_wrapped_ipd": 1026
+      }
+    }
+  },
+  "license": "MIT"
+}

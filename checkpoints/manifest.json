@@ -1,0 +1,12 @@
+{
+  "model": "TCSE-AASIST",
+  "status": "bundled",
+  "filename": "tcse_aasist.pt",
+  "url": null,
+  "sha256": "405ce4138260fe749a6b6e3792d7d22ed89a458c79a42eb7f84cb140947ccd2a",
+  "bytes": 2144028,
+  "epoch": 12,
+  "seed": 42,
+  "source_sha256": "f4ac94bc3488795d92ca7f9e5cc25badcbc6a46bc7056beca74f3bae61ac5cd4",
+  "note": "Included directly in the code-and-checkpoint release. The binary preserves all 246 tensors of the author's epoch-12, seed-42 paper model. A network download URL is unnecessary for this bundled distribution."
+}

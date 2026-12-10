@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this implementation or the SRDF protocols, please cite the paper below."
+type: software
+title: "SRDF: TCSE-AASIST code and evaluation protocols"
+authors:
+  - family-names: Guo
+    given-names: Xiaoxuan
+  - family-names: Zhou
+    given-names: Jiayi
+  - family-names: Xie
+    given-names: Yuankun
+  - family-names: Ma
+    given-names: Zihan
+  - family-names: Zhang
+    given-names: Changhao
+  - family-names: Huang
+    given-names: Hengyan
+  - family-names: Huang
+    given-names: Xiaoying
+  - family-names: Cheng
+    given-names: Haonan
+  - family-names: Ye
+    given-names: Long
+  - family-names: Zhang
+    given-names: Qin
+license: MIT
+repository-code: "https://github.com/yangchunmian123/SRDF"
+preferred-citation:
+  type: conference-paper
+  title: "SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection"
+  year: 2027
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  authors:
+    - family-names: Guo
+      given-names: Xiaoxuan
+    - family-names: Zhou
+      given-names: Jiayi
+    - family-names: Xie
+      given-names: Yuankun
+    - family-names: Ma
+      given-names: Zihan
+    - family-names: Zhang
+      given-names: Changhao
+    - family-names: Huang
+      given-names: Hengyan
+    - family-names: Huang
+      given-names: Xiaoying
+    - family-names: Cheng
+      given-names: Haonan
+    - family-names: Ye
+      given-names: Long
+    - family-names: Zhang
+      given-names: Qin

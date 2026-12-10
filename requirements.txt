@@ -1,0 +1,8 @@
+# TCSE-AASIST runtime. Select CPU/CUDA wheels as described in README.md.
+# The supplied training recipe specifies Python 3.10 and CUDA 12.1.
+
+torch==2.1.2
+torchaudio==2.1.2
+numpy==1.26.3
+soundfile==0.12.1
+tqdm>=4.66,<5

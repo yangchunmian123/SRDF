@@ -1,0 +1,48 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated runs, local weights, downloads and logs
+/runs/
+/outputs/
+/work/
+# Original author checkpoint archive (may contain optimizer state/private paths)
+/TCSE-AASIST_paper_20260624/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.part
+*.log
+*.zip
+*.zip.part*
+*.tar
+*.tar.gz
+
+# Audio and locally extracted raw indexes. The bundled compressed indexes and
+# systems.tsv are versioned; the audio directory may be outside the repository.
+*.wav
+*.flac
+*.mp3
+/data/bonafide/
+/data/spoof/
+/data/mono/
+/data/metadata/
+/data/protocol_*.tsv
+/checkpoints/*.pt.json
+
+# The small, verified paper inference checkpoint is part of this release.
+!/checkpoints/tcse_aasist.pt
+!/checkpoints/tcse_aasist.json

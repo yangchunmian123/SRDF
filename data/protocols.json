@@ -1,0 +1,30 @@
+{
+  "source": "Original metadata/split indexes from SRDF_fixed_20261027",
+  "compression": "gzip; decompressed bytes are identical to the original TSV files",
+  "files": {
+    "protocol_train.tsv.gz": {
+      "rows": 295024,
+      "bytes": 2040545,
+      "sha256": "a971c041694191f65313feb6828e2697b9442d9f9080a5b626bb887aa884f61e",
+      "uncompressed_sha256": "5286914e3a075f3b8ebf7075c48e03982eb252f120af6d34aea088df78ee7a75"
+    },
+    "protocol_dev.tsv.gz": {
+      "rows": 25196,
+      "bytes": 182116,
+      "sha256": "b37d872d71cf38a9501195a28b0feeda7a40afcf2b8a47a654d87b12958b7de7",
+      "uncompressed_sha256": "906c7a48711de829d8d29aa1df58fad0722be33b733fc25be9e905f53e69ee0a"
+    },
+    "protocol_eval.tsv.gz": {
+      "rows": 391724,
+      "bytes": 2979294,
+      "sha256": "c513e6f016288c9f9cfa084a8f61dae58cc406ef39663d8edbaf2eb330c74c7f",
+      "uncompressed_sha256": "6401cf37d1fe75fdb317e4d4ed5493be154a9fa55b8e5515aa9fc64435f04622"
+    },
+    "protocol_eval_strict.tsv.gz": {
+      "rows": 71504,
+      "bytes": 537509,
+      "sha256": "a6c5bf75b6f0c339d2a50f2e97c00011271353edbe5b2f0927a82a773590af1d",
+      "uncompressed_sha256": "05d0327fecc867348145738a3d95d23e1dee83741d11ac1150f1dff1882763dc"
+    }
+  }
+}

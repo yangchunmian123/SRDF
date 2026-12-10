@@ -1,0 +1,8 @@
+system_id	system_name	method_subset
+S0	binaural_speech	seen
+S1	diff_stereo	seen
+S2	nfs_binaural	seen
+S3	ambisonizer	unseen
+S4	bewo	unseen
+S5	binaural_grad	unseen
+S6	point2sound	unseen

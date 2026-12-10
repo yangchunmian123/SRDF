@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Xiaoxuan Guo
+Copyright (c) 2026 The Stereo Speech Spoofing Detection Authors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,13 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+----------------------------------------------------------------------
+
+SCOPE: This license applies to the repository's code, original protocol indexes
+and author-provided TCSE-AASIST weights, as selected in the original release.
+Adapted third-party code retains the notices in THIRD_PARTY_NOTICES.md.
+Source/derived audio and pretrained generator assets retain their respective
+terms; this license does not relicense those assets. Audio is not bundled; 
+the TCSE-AASIST inference checkpoint is included in the checkpoints/ directory.
+See data/DATASET_PREPARATION.md and checkpoints/README.md.
