@@ -7,12 +7,13 @@
   Hengyan Huang, Xiaoying Huang, Haonan Cheng, Long Ye, and Qin Zhang
 </p>
 <p align="center">
-  <a href="https://arxiv.org/abs/XXXX"><img src="https://img.shields.io/badge/Paper-Coming%20Soon-blue" alt="Paper" height="28"></a>
+  <a href="https://arxiv.org/abs/2612.17016"><img src="https://img.shields.io/badge/Paper-arXiv%3A2612.17016-blue" alt="Paper on arXiv" height="28"></a>
   &nbsp;
   <a href="https://github.com/yangchunmian123/SRDF"><img src="https://img.shields.io/badge/Code-GitHub-blue" alt="Code on GitHub" height="28"></a>
   &nbsp;
   <a href="https://huggingface.co/datasets/yangchunmian123/SRDF"><img src="https://img.shields.io/badge/Dataset-Hugging%20Face-blue" alt="SRDF Dataset" height="28"></a>
 </p>
+
 
 
 <p align="center">
